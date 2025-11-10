@@ -1,0 +1,48 @@
+{
+  "Names": [
+    "Aragorn", "Legolas", "Gimli", "Frodo", "Gandalf", "Boromir", "Samwise", "Merry", "Pippin", "Elrond",
+    "Galadriel", "Saruman", "Sauron", "Bilbo", "Thorin", "Eowyn", "Faramir", "Arwen", "Celeborn", "Radagast",
+    "Gollum", "Denethor", "Treebeard", "Witch-king", "Balin", "Dwalin", "Kili", "Fili", "Bard", "Thranduil",
+    "Glorfindel", "Haldir", "Isildur", "Luthien", "Tauriel", "Beregond", "Grima", "Shelob", "Azog", "Bolg"
+  ],
+  "Races": [
+    "Human", "Dwarf", "Elf", "Halfling", "Dragonborn", "Gnome", "Half-Elf", "Half-Orc", "Tiefling"
+  ],
+  "Classes": [
+    "Barbarian", "Bard", "Cleric", "Druid", "Fighter", "Monk", "Paladin", "Ranger", "Rogue", "Sorcerer", "Warlock", "Wizard"
+  ],
+  "Alignments": [
+    "Lawful Good", "Neutral Good", "Chaotic Good", "Lawful Neutral", "True Neutral", "Chaotic Neutral", "Lawful Evil", "Neutral Evil", "Chaotic Evil"
+  ],
+  "Backgrounds": [
+    "Acolyte", "Charlatan", "Criminal", "Entertainer", "Folk Hero", "Guild Artisan", "Hermit", "Noble", "Outlander", "Sage", "Sailor", "Soldier", "Urchin"
+  ],
+  "PersonalityTraits": [
+    "I am always polite and respectful.",
+    "I am haunted by memories of war.",
+    "I enjoy taking risks and living on the edge.",
+    "I have a strong sense of justice.",
+    "I am quick to anger but also quick to forgive."
+  ],
+  "Ideals": [
+    "Charity: I always try to help those in need.",
+    "Freedom: Everyone should be free to pursue their own destiny.",
+    "Honor: I will uphold my personal code of honor at all costs.",
+    "Knowledge: The pursuit of knowledge is the highest calling.",
+    "Loyalty: I am fiercely loyal to my friends and allies."
+  ],
+  "Bonds": [
+    "I will do anything to protect my family.",
+    "I owe my life to the person who saved me.",
+    "I am searching for a lost artifact of great importance.",
+    "I am determined to prove myself worthy of my heritage.",
+    "I have a secret that could ruin me if it were revealed."
+  ],
+  "Flaws": [
+    "I have a tendency to be reckless and impulsive.",
+    "I struggle with trust issues and find it hard to open up to others.",
+    "I am easily distracted by shiny objects or new experiences.",
+    "I have a quick temper that can get me into trouble.",
+    "I am overly ambitious and sometimes take on more than I can handle."
+  ]
+}

@@ -1,0 +1,76 @@
+:root{
+    --primary-color: #5A7DDA;
+    --secondary-color: #A7D962;
+    --bg-color: #4C4F59;
+    --font-family1: 'Arial', sans-serif;
+    --form-color1: #222;
+    --main-text-color: #EEE;
+    --secondary-text-color: #A7D962;;
+}
+
+
+h1{
+    color: var(--main-text-color);
+    text-align: center;
+    font-family: var(--font-family1);
+}
+
+button{
+    display: block;
+    margin: 20px auto;
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: var(--bg-color);
+    color: var(--primary-color);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    outline: var(--secondary-color) 2px solid;
+    margin-top: 50px;
+}
+
+button:hover{
+    background-color: var(--secondary-color);
+}
+
+p{
+    text-align: center;
+    font-family: var(--font-family1);
+    font-size: 18px;
+    color: var(--primary-color);
+}
+
+body{
+    background-color: var(--bg-color);
+    margin: 0;
+    padding: 20px;
+}
+
+.character-form {
+  background-color: var(--form-color1);
+  color: white;
+  border-radius: 8px;
+  padding: 15px;
+}
+
+.character-form label {
+  display: flex;
+  flex-direction: column;
+  font-weight: bold;
+}
+
+.character-form input {
+  margin-top: 4px;
+  padding: 6px;
+  border-radius: 4px;
+}
+
+.stat-line {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: var(--form-color1);
+  padding: 5px 8px;
+  border-radius: 6px;
+  margin-top: 4px;
+}
